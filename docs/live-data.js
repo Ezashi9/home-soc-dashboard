@@ -1,66 +1,66 @@
 window.LIVE_FEED_DATA = {
- "fetched_at": "2026-11-27T16:38:44+00:00",
- "dshield_date": "2026-11-27",
+ "fetched_at": "2026-11-28T15:29:43+00:00",
+ "dshield_date": "2026-11-28",
  "ports": [
-  {
-   "port": 443,
-   "name": "HTTPS",
-   "attacks": 913352,
-   "sources": 15112
-  },
-  {
-   "port": 80,
-   "name": "HTTP",
-   "attacks": 769572,
-   "sources": 7173
-  },
   {
    "port": 22,
    "name": "SSH",
-   "attacks": 456194,
-   "sources": 7998
+   "attacks": 267404,
+   "sources": 6255
+  },
+  {
+   "port": 443,
+   "name": "HTTPS",
+   "attacks": 211893,
+   "sources": 10327
   },
   {
    "port": 2222,
    "name": "SSH (alt)",
-   "attacks": 201603,
-   "sources": 3241
+   "attacks": 183198,
+   "sources": 2624
   },
   {
    "port": 8080,
    "name": "HTTP (alt)",
-   "attacks": 189786,
-   "sources": 5029
-  },
-  {
-   "port": 8000,
-   "name": "HTTP (alt)",
-   "attacks": 169258,
-   "sources": 3787
+   "attacks": 134631,
+   "sources": 2965
   },
   {
    "port": 23,
    "name": "Telnet",
-   "attacks": 160753,
-   "sources": 8017
+   "attacks": 118955,
+   "sources": 5893
+  },
+  {
+   "port": 8000,
+   "name": "HTTP (alt)",
+   "attacks": 106853,
+   "sources": 2000
+  },
+  {
+   "port": 80,
+   "name": "HTTP",
+   "attacks": 103021,
+   "sources": 4246
   },
   {
    "port": 9000,
    "name": "",
-   "attacks": 149669,
-   "sources": 2818
+   "attacks": 93571,
+   "sources": 1640
+  },
+  {
+   "port": 16767,
+   "name": "",
+   "attacks": 82009,
+   "sources": 3538
   },
   {
    "port": 7547,
    "name": "",
-   "attacks": 114707,
-   "sources": 2153
-  },
-  {
-   "port": 7680,
-   "name": "",
-   "attacks": 102308,
-   "sources": 2630
+   "attacks": 68999,
+   "sources": 1050
   }
  ],
  "scanners": [
@@ -392,257 +392,257 @@ window.LIVE_FEED_DATA = {
  ],
  "ssh": [
   {
-   "ip": "195.178.110.228",
+   "ip": "187.16.96.250",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 90990,
-   "last_reported": "2026-11-27T16:22:18+00:00",
-   "country": "NL",
-   "isp": "TECHOFF SRV LIMITED",
-   "usage_type": "Data Center/Web Hosting/Transit"
-  },
-  {
-   "ip": "213.209.159.242",
-   "verdict": "malicious",
-   "abuse_score": 100,
-   "total_reports": 36969,
-   "last_reported": "2026-11-27T16:35:25+00:00",
-   "country": "NL",
-   "isp": "Feo Prest SRL",
-   "usage_type": "Data Center/Web Hosting/Transit"
-  },
-  {
-   "ip": "189.203.163.10",
-   "verdict": "malicious",
-   "abuse_score": 100,
-   "total_reports": 22500,
-   "last_reported": "2026-11-27T16:38:45+00:00",
-   "country": "MX",
-   "isp": "TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",
+   "total_reports": 39803,
+   "last_reported": "2026-11-28T15:19:17+00:00",
+   "country": "BR",
+   "isp": "Mundivox LTDA",
    "usage_type": "Fixed Line ISP"
   },
   {
-   "ip": "103.154.62.14",
+   "ip": "125.142.37.91",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 19878,
-   "last_reported": "2026-11-27T15:01:30+00:00",
-   "country": "VN",
-   "isp": "SUNCLOUD TECHNOLOGY INFRASTRUCTURE JOINT STOCK COMPANY",
+   "total_reports": 25356,
+   "last_reported": "2026-11-28T15:11:02+00:00",
+   "country": "KR",
+   "isp": "Korea Telecom",
    "usage_type": "Fixed Line ISP"
   },
   {
-   "ip": "192.253.248.229",
+   "ip": "83.235.21.125",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 17082,
-   "last_reported": "2026-11-27T16:29:32+00:00",
+   "total_reports": 12334,
+   "last_reported": "2026-11-28T15:20:28+00:00",
+   "country": "GR",
+   "isp": "Ote SA (Hellenic Telecommunications Organisation)",
+   "usage_type": "Fixed Line ISP"
+  },
+  {
+   "ip": "20.71.254.235",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 10088,
+   "last_reported": "2026-11-28T15:18:24+00:00",
    "country": "NL",
-   "isp": "Secure Internet LLC (UK)",
-   "usage_type": "Data Center/Web Hosting/Transit"
-  },
-  {
-   "ip": "45.78.207.244",
-   "verdict": "malicious",
-   "abuse_score": 100,
-   "total_reports": 13300,
-   "last_reported": "2026-11-27T16:24:52+00:00",
-   "country": "SG",
-   "isp": "BYTEPLUS",
-   "usage_type": "Data Center/Web Hosting/Transit"
-  },
-  {
-   "ip": "141.98.11.11",
-   "verdict": "malicious",
-   "abuse_score": 100,
-   "total_reports": 10908,
-   "last_reported": "2026-11-27T16:00:08+00:00",
-   "country": "LT",
-   "isp": "UAB Host Baltic",
-   "usage_type": "Data Center/Web Hosting/Transit"
-  },
-  {
-   "ip": "20.115.209.228",
-   "verdict": "malicious",
-   "abuse_score": 100,
-   "total_reports": 6946,
-   "last_reported": "2026-11-27T16:14:28+00:00",
-   "country": "US",
    "isp": "Microsoft Corporation",
    "usage_type": "Data Center/Web Hosting/Transit"
   },
   {
-   "ip": "66.132.195.109",
+   "ip": "47.254.192.213",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 6051,
-   "last_reported": "2026-11-27T16:21:11+00:00",
+   "total_reports": 6457,
+   "last_reported": "2026-11-28T13:30:26+00:00",
+   "country": "MY",
+   "isp": "Alibaba Cloud - MY",
+   "usage_type": "Data Center/Web Hosting/Transit"
+  },
+  {
+   "ip": "66.132.172.105",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 5906,
+   "last_reported": "2026-11-28T13:00:13+00:00",
    "country": "US",
    "isp": "Censys, Inc.",
    "usage_type": "Data Center/Web Hosting/Transit"
   },
   {
-   "ip": "66.132.172.220",
+   "ip": "109.160.32.133",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 5749,
-   "last_reported": "2026-11-27T12:00:07+00:00",
-   "country": "US",
-   "isp": "Censys, Inc.",
+   "total_reports": 5692,
+   "last_reported": "2026-11-28T15:16:56+00:00",
+   "country": "NL",
+   "isp": "Global Communication Net Plc",
    "usage_type": "Data Center/Web Hosting/Transit"
   },
   {
-   "ip": "121.46.244.23",
+   "ip": "45.95.174.62",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 3582,
-   "last_reported": "2026-11-27T16:13:49+00:00",
-   "country": "CN",
-   "isp": "shanghai wexchange network technology Co. Ltd.",
-   "usage_type": "Fixed Line ISP"
-  },
-  {
-   "ip": "60.165.119.59",
-   "verdict": "malicious",
-   "abuse_score": 100,
-   "total_reports": 3099,
-   "last_reported": "2026-11-27T16:04:44+00:00",
-   "country": "CN",
-   "isp": "CHINANET Gansu province network",
-   "usage_type": "Fixed Line ISP"
-  },
-  {
-   "ip": "117.173.65.4",
-   "verdict": "malicious",
-   "abuse_score": 100,
-   "total_reports": 2782,
-   "last_reported": "2026-11-27T16:13:14+00:00",
-   "country": "CN",
-   "isp": "China Mobile Communications Corporation",
-   "usage_type": "Fixed Line ISP"
-  },
-  {
-   "ip": "106.12.178.108",
-   "verdict": "malicious",
-   "abuse_score": 100,
-   "total_reports": 1789,
-   "last_reported": "2026-11-27T16:00:10+00:00",
-   "country": "CN",
-   "isp": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
+   "total_reports": 3523,
+   "last_reported": "2026-11-28T14:46:01+00:00",
+   "country": "FR",
+   "isp": "Mo's Operations GmbH",
    "usage_type": "Data Center/Web Hosting/Transit"
   },
   {
-   "ip": "151.243.11.139",
+   "ip": "165.154.11.64",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 1591,
-   "last_reported": "2026-11-27T11:31:10+00:00",
-   "country": "DE",
-   "isp": "LLC VASH KREDIT BANK",
+   "total_reports": 3365,
+   "last_reported": "2026-11-28T15:00:06+00:00",
+   "country": "NG",
+   "isp": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
    "usage_type": "Data Center/Web Hosting/Transit"
   },
   {
-   "ip": "120.71.5.15",
+   "ip": "101.126.153.162",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 1425,
-   "last_reported": "2026-11-27T09:49:47+00:00",
+   "total_reports": 2728,
+   "last_reported": "2026-11-28T12:32:54+00:00",
+   "country": "CN",
+   "isp": "Beijing Volcano Engine Technology Co., Ltd.",
+   "usage_type": "Data Center/Web Hosting/Transit"
+  },
+  {
+   "ip": "185.247.137.246",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 1473,
+   "last_reported": "2026-11-28T12:37:51+00:00",
+   "country": "GB",
+   "isp": "Driftnet Ltd",
+   "usage_type": "Data Center/Web Hosting/Transit"
+  },
+  {
+   "ip": "87.236.176.60",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 1368,
+   "last_reported": "2026-11-28T09:50:29+00:00",
+   "country": "GB",
+   "isp": "Driftnet Ltd",
+   "usage_type": "Data Center/Web Hosting/Transit"
+  },
+  {
+   "ip": "120.71.148.144",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 1327,
+   "last_reported": "2026-11-28T07:02:12+00:00",
    "country": "CN",
    "isp": "CHINANET Xinjiang province network",
    "usage_type": "Fixed Line ISP"
   },
   {
-   "ip": "193.34.212.54",
+   "ip": "193.24.211.151",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 1362,
-   "last_reported": "2026-11-27T14:49:13+00:00",
-   "country": "PL",
-   "isp": "MEVSPACE sp. z o.o.",
+   "total_reports": 857,
+   "last_reported": "2026-11-28T15:20:27+00:00",
+   "country": "BG",
+   "isp": "Layer7 Networks GmbH",
    "usage_type": "Data Center/Web Hosting/Transit"
   },
   {
-   "ip": "114.12.19.236",
+   "ip": "171.103.55.193",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 571,
-   "last_reported": "2026-11-27T15:56:53+00:00",
-   "country": "ID",
-   "isp": "IOH B2B",
+   "total_reports": 838,
+   "last_reported": "2026-11-28T00:00:24+00:00",
+   "country": "TH",
+   "isp": "True Internet Co., Ltd.",
    "usage_type": "Fixed Line ISP"
   },
   {
-   "ip": "139.84.216.190",
+   "ip": "123.138.15.66",
    "verdict": "malicious",
    "abuse_score": 100,
-   "total_reports": 135,
-   "last_reported": "2026-11-27T15:33:11+00:00",
-   "country": "IN",
-   "isp": "The Constant Company, LLC",
-   "usage_type": "Data Center/Web Hosting/Transit"
-  },
-  {
-   "ip": "187.127.82.69",
-   "verdict": "malicious",
-   "abuse_score": 100,
-   "total_reports": 97,
-   "last_reported": "2026-11-27T13:02:57+00:00",
-   "country": "DE",
-   "isp": "Hostinger Operations UAB",
-   "usage_type": "Data Center/Web Hosting/Transit"
-  },
-  {
-   "ip": "219.141.192.10",
-   "verdict": "malicious",
-   "abuse_score": 100,
-   "total_reports": 57,
-   "last_reported": "2026-11-26T20:15:45+00:00",
+   "total_reports": 638,
+   "last_reported": "2026-11-27T23:45:39+00:00",
    "country": "CN",
-   "isp": "CHINANET Beijing Province Network",
+   "isp": "China Unicom Shannxi province network",
    "usage_type": "Fixed Line ISP"
   },
   {
-   "ip": "113.161.94.184",
+   "ip": "168.107.20.21",
    "verdict": "malicious",
-   "abuse_score": 77,
-   "total_reports": 496,
-   "last_reported": "2026-11-27T13:42:01+00:00",
+   "abuse_score": 100,
+   "total_reports": 530,
+   "last_reported": "2026-11-28T12:41:07+00:00",
+   "country": "KR",
+   "isp": "Oracle Corporation",
+   "usage_type": "Data Center/Web Hosting/Transit"
+  },
+  {
+   "ip": "220.154.139.216",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 363,
+   "last_reported": "2026-11-28T15:08:23+00:00",
+   "country": "CN",
+   "isp": "China Telecom Group Corporation Qingdao Branch",
+   "usage_type": "Fixed Line ISP"
+  },
+  {
+   "ip": "159.65.125.39",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 348,
+   "last_reported": "2026-11-28T09:19:23+00:00",
+   "country": "DE",
+   "isp": "DigitalOcean, LLC",
+   "usage_type": "Data Center/Web Hosting/Transit"
+  },
+  {
+   "ip": "34.3.84.41",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 310,
+   "last_reported": "2026-11-27T22:55:04+00:00",
+   "country": "NL",
+   "isp": "Google LLC",
+   "usage_type": "Data Center/Web Hosting/Transit"
+  },
+  {
+   "ip": "107.172.191.213",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 240,
+   "last_reported": "2026-11-28T10:26:46+00:00",
+   "country": "US",
+   "isp": "RackNerd LLC",
+   "usage_type": "Data Center/Web Hosting/Transit"
+  },
+  {
+   "ip": "206.189.76.36",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 162,
+   "last_reported": "2026-11-28T08:46:26+00:00",
+   "country": "US",
+   "isp": "DigitalOcean, LLC",
+   "usage_type": "Data Center/Web Hosting/Transit"
+  },
+  {
+   "ip": "103.90.224.225",
+   "verdict": "malicious",
+   "abuse_score": 100,
+   "total_reports": 105,
+   "last_reported": "2026-11-28T15:00:06+00:00",
+   "country": "VN",
+   "isp": "Vietnix cloud company limited",
+   "usage_type": "Fixed Line ISP"
+  },
+  {
+   "ip": "123.24.206.35",
+   "verdict": "malicious",
+   "abuse_score": 83,
+   "total_reports": 28,
+   "last_reported": "2026-11-28T10:16:59+00:00",
    "country": "VN",
    "isp": "Vietnam Posts and Telecommunications Group",
    "usage_type": "Fixed Line ISP"
   },
   {
-   "ip": "69.144.137.150",
+   "ip": "112.28.209.203",
    "verdict": "suspicious",
-   "abuse_score": 58,
-   "total_reports": 21,
-   "last_reported": "2026-11-27T01:24:02+00:00",
-   "country": "US",
-   "isp": "Charter Communications LLC",
-   "usage_type": "Fixed Line ISP"
-  },
-  {
-   "ip": "46.19.67.131",
-   "verdict": "suspicious",
-   "abuse_score": 51,
-   "total_reports": 12,
-   "last_reported": "2026-11-27T14:11:51+00:00",
-   "country": "RU",
-   "isp": "JSC TIMEWEB",
-   "usage_type": "Data Center/Web Hosting/Transit"
-  },
-  {
-   "ip": "143.202.78.76",
-   "verdict": "low",
-   "abuse_score": 24,
-   "total_reports": 3,
-   "last_reported": "2026-11-27T01:27:25+00:00",
-   "country": "MX",
-   "isp": "Tecnologias Avanzadas S. de R.L. de C.V.",
+   "abuse_score": 38,
+   "total_reports": 60,
+   "last_reported": "2026-11-28T10:06:15+00:00",
+   "country": "CN",
+   "isp": "China Mobile Communications Corporation",
    "usage_type": "Fixed Line ISP"
   }
  ],
- "ssh_total": 4372,
+ "ssh_total": 4122,
  "stats": {
   "scanners": {
    "count": 25,
@@ -657,11 +657,10 @@ window.LIVE_FEED_DATA = {
   "ssh": {
    "count": 25,
    "checked": 25,
-   "malicious": 22,
+   "malicious": 24,
    "verdicts": {
-    "malicious": 22,
-    "suspicious": 2,
-    "low": 1
+    "malicious": 24,
+    "suspicious": 1
    },
    "median_score": 100
   }
@@ -669,7 +668,7 @@ window.LIVE_FEED_DATA = {
  "countries": [
   [
    "RU",
-   14
+   13
   ],
   [
    "NL",
@@ -677,18 +676,26 @@ window.LIVE_FEED_DATA = {
   ],
   [
    "CN",
-   7
-  ],
-  [
-   "US",
    6
   ],
   [
-   "DE",
+   "US",
+   5
+  ],
+  [
+   "GB",
    3
   ],
   [
-   "MX",
+   "DE",
+   2
+  ],
+  [
+   "BG",
+   2
+  ],
+  [
+   "KR",
    2
   ],
   [
@@ -698,22 +705,14 @@ window.LIVE_FEED_DATA = {
   [
    "ES",
    1
-  ],
-  [
-   "GB",
-   1
-  ],
-  [
-   "BG",
-   1
   ]
  ],
  "kpis": {
   "top_port": {
-   "port": 443,
-   "name": "HTTPS",
-   "attacks": 913352,
-   "sources": 15112
+   "port": 22,
+   "name": "SSH",
+   "attacks": 267404,
+   "sources": 6255
   },
   "loudest": {
    "ip": "13.94.254.200",
